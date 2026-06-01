@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="Term-Project-20210175-TaehyunKim">
+    <resource name="FSharpSignatureData.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpOptimizationData.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.Term-Project-20210175-TaehyunKim" action="remove"></resource>
+  </assembly>
+</linker>

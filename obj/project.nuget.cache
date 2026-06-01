@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "z5ijdmDWiAw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kykso\\Downloads\\Understanding_of_programming\\term project\\Term-Project-20210175-TaehyunKim\\Term-Project-20210175-TaehyunKim.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kykso\\.nuget\\packages\\fsharp.core\\11.0.100\\fsharp.core.11.0.100.nupkg.sha512"
+  ],
+  "logs": []
+}
