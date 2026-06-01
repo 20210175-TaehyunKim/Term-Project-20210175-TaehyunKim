@@ -77,17 +77,14 @@ let rec Game () =
     printfn "Enter the size of the board (width * height)"
     printf "width (0<width<=50) = "
     let width = try Console.ReadLine () |> Convert.ToInt32 with _ -> -1
-    if width < 0 || width > 50 then printf "invalid input"; Game ()
-    else 
-        printf "height (0<height<=50) = "
-        let height = try Console.ReadLine () |> Convert.ToInt32 with _ -> -1
-        if height < 0 || height > 50 then printf "invalid input"; Game ()
-        else
-            printfn "Enter the ratio of Bomb from 0 to 1 (recommended to set below 0.2)"
-            printf "ratio (0<=ratio<=1) = "
-            let ratio = try Console.ReadLine () |> Convert.ToDouble with _ -> -1
-            if ratio < 0 || ratio > 1 then printf "invalid input"; Game ()
-            else
-                let board = OpenFirst width height ratio
-                GameLoop true board Open
+    if width < 0 || width > 50 then printf "invalid input"
+    printf "height (0<height<=50) = "
+    let height = try Console.ReadLine () |> Convert.ToInt32 with _ -> -1
+    if height < 0 || height > 50 then printf "invalid input"
+    printfn "Enter the ratio of Bomb from 0 to 1 (recommended to set below 0.2)"
+    printf "ratio (0<=ratio<=1) = "
+    let ratio = try Console.ReadLine () |> Convert.ToDouble with _ -> -1
+    if ratio < 0 || ratio > 1 then printf "invalid input"
+    let board = OpenFirst width height ratio
+    GameLoop true board Open
     0

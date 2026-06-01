@@ -27,3 +27,4 @@ C:\Users\kykso\Downloads\Understanding_of_programming\term project\Term-Project-
 C:\Users\kykso\Downloads\Understanding_of_programming\term project\Term-Project-20210175-TaehyunKim\obj\Debug\net10.0\Term-Project-20210175-TaehyunKim.pdb
 C:\Users\kykso\Downloads\Understanding_of_programming\term project\Term-Project-20210175-TaehyunKim\obj\Debug\net10.0\Term-Project-20210175-TaehyunKim.genruntimeconfig.cache
 C:\Users\kykso\Downloads\Understanding_of_programming\term project\Term-Project-20210175-TaehyunKim\obj\Debug\net10.0\ref\Term-Project-20210175-TaehyunKim.dll
+C:\Users\kykso\Downloads\Understanding_of_programming\term project\Term-Project-20210175-TaehyunKim\obj\Debug\net10.0\Term-Project-20210175-TaehyunKim.sourcelink.json
