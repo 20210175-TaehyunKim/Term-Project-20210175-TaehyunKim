@@ -9,7 +9,7 @@ let MakeBoard (lst: array<array<int * int * int>>) =
 
 //when the bomb is opened, set every bomb visible
 let GameOver (lst: array<array<int * int * int>>) =
-    lst |> Array.map (Array.map (fun (x, y, z) -> if x = 1 then "●" else (if z = 0 then " " else $"{y}")))
+    lst |> Array.map (Array.map (fun (x, y, z) -> if x = 1 then"●" else (if z = 0 then " " else $"{y}")))
 
 //print the board
 let PrintBoard (lst: array<array<string>>)=
@@ -25,8 +25,9 @@ let PrintBoard (lst: array<array<string>>)=
         | hd :: tl ->
             if layer = 0 then printf " x┌"; (for i in 1 .. hd.Length - 1 do printf "─┬"); printfn "─┐"
             else printf $"  ├"; (for i in 1 .. hd.Length - 1 do printf "─┼"); printfn "─┤"
-            let line = hd |> Array.fold (fun acc x -> acc + x + "│") "│"
-            if layer < 9 then printfn $" {layer+1}{line}" else printfn $"{layer+1}{line}"
+            if layer < 9 then printf $" {layer+1}│" else printf $"{layer+1}│"
+            hd |> Array.fold (fun _ x -> (if (x = "F") || (x = "●") then printf $"\u001B[31m{x}\u001B[0m" else if x = "0" then printf $"{x}" else printf $"\u001B[32m{x}\u001B[0m"); printf "│") ()
+            printfn ""
             if tl = [] then printf "  └"; (for i in 1 .. hd.Length - 1 do printf "─┴"); printfn "─┘" else iter tl (layer + 1)
     iter (Array.toList lst) 0
 

@@ -10,7 +10,7 @@ open System.Reflection
 [<assembly: System.Reflection.AssemblyCompanyAttribute("Term-Project-20210175-TaehyunKim")>]
 [<assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")>]
 [<assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")>]
-[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5df1c873793005283aa68d3711edbd8a9d8049c1")>]
+[<assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2a959e3379c7b49dc55f886e118fc7cb8d37c927")>]
 [<assembly: System.Reflection.AssemblyProductAttribute("Term-Project-20210175-TaehyunKim")>]
 [<assembly: System.Reflection.AssemblyTitleAttribute("Term-Project-20210175-TaehyunKim")>]
 [<assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")>]
