@@ -29,6 +29,8 @@ let rec Select (x: int) (y: int) (board: array<array<int * int * int>>) =
             else board
 
 let trd tuple = (fun (_, _, t) -> t) tuple
+
+//When you re-open the opened cell that flag all the adjacent bombs, open the neighbor cells
 let OpenNeighbors (x: int) (y: int) (board: array<array<int * int * int>>) =
     let boundary (x, y) = x >= 0 && x < board.Length && y >= 0 && y < board[x].Length
     let neighbors x y = 
